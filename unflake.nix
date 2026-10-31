@@ -7,17 +7,17 @@ let
       type = "github";
       owner = "hercules-ci";
       repo = "flake-parts";
-      rev = "024633cd702b10285db5cb19b40ad48d2399ba60";
-      lastModified = 1790898470;
-      narHash = "sha256-zTwuwezD0w3hpga6a6P8emidzAZFyWqlNeRBlpWOOl8=";
+      rev = "ea2630b7470978622c7689a1ff75d2b389175399";
+      lastModified = 1793576659;
+      narHash = "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=";
     };
     unflake_github_mic92_bun2nix_ref_llm-agents = {
       type = "github";
       owner = "mic92";
       repo = "bun2nix";
-      rev = "07a5bfc8ac36c5370199343fa620b69f63186e33";
-      lastModified = 1790001035;
-      narHash = "sha256-1/SLBjSYBzDdDhvLQ83wrzBakyS/xNGgtxHGNuveOEQ=";
+      rev = "b8243c1e7ccacfe66210311884708687c883ae47";
+      lastModified = 1795172407;
+      narHash = "sha256-fSkAj71qq1cD7k6+zb8oJbd77feGRO++WX50XOcHBM0=";
     };
     unflake_github_nix-community_bun2nix_ref_2-1-0 = {
       type = "github";
@@ -31,9 +31,9 @@ let
       type = "github";
       owner = "nix-community";
       repo = "nixpkgs.lib";
-      rev = "d0f596215fbb1603854039023c281b7c2ed1fd33";
-      lastModified = 1792290253;
-      narHash = "sha256-Kgup1sH+/4qilwusTsSZ4PVjvVABEu5mrgWcZqZ7ePw=";
+      rev = "60b7a3d35d15b929550e9e1c7d565e527691b735";
+      lastModified = 1794715557;
+      narHash = "sha256-/clTJxLt3e+lo0+Wn99IMhlAAXQE6FB4lFBLRROeyKI=";
     };
     unflake_github_nix-systems_default = {
       type = "github";
@@ -55,33 +55,33 @@ let
       type = "github";
       owner = "nixos";
       repo = "nixpkgs";
-      rev = "fe13242281a67641c0102cdb1087f0ebe586c7df";
-      lastModified = 1792094642;
-      narHash = "sha256-zp8ToDMnqZcu4o4IH9pdwXFXGp7yLm/M0dEnNWnyd7I=";
+      rev = "0bb8272318b4ca41bf0edc6224df3e3e3046b70d";
+      lastModified = 1795085501;
+      narHash = "sha256-S5keGWzaKpuXo9MNoIC2FfTIuTyTnx8P4NhYJMEsTLI=";
     };
     unflake_github_nixos_nixpkgs_ref_nixpkgs-26-05-darwin = {
       type = "github";
       owner = "nixos";
       repo = "nixpkgs";
-      rev = "e16b7a8dc0d467861b053a85f437d7dede44963c";
-      lastModified = 1792357144;
-      narHash = "sha256-ID3w97GF89cYVbvM7Bfr9mcbZF4tY8V0/qsu/R5s9RM=";
+      rev = "ca9c2429e2d01d6e75541ba92ef4e62faad696e2";
+      lastModified = 1795147381;
+      narHash = "sha256-8Zhru7g6o6N01kCIHIPXwt8gSp982cPzph/rXPVfzXc=";
     };
     unflake_github_nixos_nixpkgs_ref_nixpkgs-unstable = {
       type = "github";
       owner = "nixos";
       repo = "nixpkgs";
-      rev = "f20cd90e28fe0403873f473b29e42662cd86e8c4";
-      lastModified = 1792116957;
-      narHash = "sha256-EjZqHKObBfIOeHZnMRVV87HB3pPq/WBkmRJWyFxmZu8=";
+      rev = "19cfded70b91ca0981373973c5b1efffdd4d6647";
+      lastModified = 1795095985;
+      narHash = "sha256-DOTZsOOoEtOY0ysY9L6JzyDHZm4lGBr6P1bt1mFXcRw=";
     };
     unflake_github_numtide_treefmt-nix = {
       type = "github";
       owner = "numtide";
       repo = "treefmt-nix";
-      rev = "0d6d739a833ba9a9c93034862e4a7b061a062a1c";
-      lastModified = 1791885023;
-      narHash = "sha256-C3alQ2MEt0zVrUSho5NUDo3jmhbff72++bfwoqT9Omo=";
+      rev = "a0a97e31a897a3537eea5c49df4f8adaa83b3b37";
+      lastModified = 1795173499;
+      narHash = "sha256-J8IYl3oEdctyvBgWr+/L01MY5Xm0TU4WXwZDccN5jjk=";
     };
     unflake_sourcehut_-alexdavid_jail-nix = {
       type = "sourcehut";
@@ -101,16 +101,16 @@ let
     unflake_git_https---github-com-lukasl-dev-pi-nix = {
       type = "git";
       url = "https://github.com/lukasl-dev/pi.nix";
-      rev = "59c2e813b74841305a4019fc01001cd3bd71125f";
-      lastModified = 1792403733;
-      narHash = "sha256-NjudrJneE05FVLCkFbMI0hp2UbYOo7EM8MkbQZNukBk=";
+      rev = "64b9daa725251ca2242480bb5579ab57b617288b";
+      lastModified = 1795194179;
+      narHash = "sha256-Tnu0JvfDJ3mpgkoHcjw9Qr2kCqNIJo0tKZGWnUOTOHg=";
     };
     unflake_git_https---github-com-numtide-llm-agents-nix = {
       type = "git";
       url = "https://github.com/numtide/llm-agents.nix";
-      rev = "8fa7ff4193be923056b342d48d5bb38466791fe1";
-      lastModified = 1792412467;
-      narHash = "sha256-+8HD0xrtrXiSMgxVSLVzxEk2EicPZBz9/bBHc2u6vb0=";
+      rev = "651289a86e658fd9252b96730c32e5f78285d108";
+      lastModified = 1795183058;
+      narHash = "sha256-O650VHG+AntDnOPvqMwBGizF8w4+00zGye7PYahNF50=";
     };
   };
   deps = indirect_deps // builtins.mapAttrs (_: spec: builtins.fetchTree spec) specs;

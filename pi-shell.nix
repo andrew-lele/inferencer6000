@@ -62,10 +62,19 @@ let
   pi = pkgs.writeShellScriptBin "pi" ''
     exec ${pkgs.secretspec}/bin/secretspec run -f ${./secretspec.toml} -- ${configured.package}/bin/pi "$@"
   '';
+
+  # Shell hook consumed by ./shell.nix and by downstream repos that splice it
+  # into their own (`shellHook = piShell.shellHook + ...`). It no longer loads
+  # keys into the shell environment — `pi` gets them from secretspec itself —
+  # so this is information only. Exported because those consumers need it.
+  shellHook = ''
+    echo "pi: API keys are injected by secretspec at launch; nothing is exported here"
+  '';
 in
 {
   inherit pkgs;
   inherit pi;
+  inherit shellHook;
   # Exposed so a single vendored package can be built without flakes:
   #   nix-build ./pi-shell.nix -A pi-packages.pi-lens
   inherit pi-packages;

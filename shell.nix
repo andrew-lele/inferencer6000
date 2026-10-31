@@ -25,6 +25,7 @@ piShell.pkgs.mkShellNoCC {
     # pi-lens language tooling — LSP servers + linters. pi-lens prefers PATH
     # binaries over its managed GitHub downloads, so the nix-provided copies win.
     nixd # nix LSP (PATH-only in pi-lens; it has no managed installer)
+    nixfmt-rs
     marksman # markdown LSP
     terraform-ls # terraform/opentofu LSP (pi-lens built-in candidate for .tf)
     tofu-ls # OpenTofu LSP (opt-in per project via .pi-lens.json custom server)
